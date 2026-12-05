@@ -18,22 +18,14 @@
 
 ## 👨‍💻 About Me
 
-```java
-public class SiddharthNahar {
+I'm a software engineer based in **Calgary, AB** with **2.5+ years of experience** building backend services and full-stack applications. My core strength is **Java/Spring Boot, C#/.NET and Node.js**, with **React and Angular** on the front end.
 
-    String role        = "Backend Engineer → AI Engineer";
-    String location    = "Calgary, AB";
-    double experience  = 2.5; // years, and counting
+Now I'm focused on **bringing AI into real products**: integrating LLMs, and building RAG systems and AI agents that are reliable enough for production.
 
-    String[] core      = { "Java / Spring Boot", "C# / .NET", "Node.js / TypeScript" };
-    String[] frontend  = { "React", "Angular" };
-    String[] ai        = { "LLM integration", "Prompt engineering", "RAG & Agents (building)" };
-
-    String mission() {
-        return "Turning solid backend engineering into reliable, real-world AI products.";
-    }
-}
-```
+- 🏢 **Software Developer** @ Landworks Resource Management, Calgary
+- ⚙️ **Software Engineer** @ Tech Extensor, India
+- 🤖 **Currently learning:** RAG, AI agents, MCP and LLM evaluation
+- 🎯 **Mission:** turn solid backend engineering into reliable, real-world AI products
 
 <br/>
 
