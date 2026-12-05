@@ -10,7 +10,7 @@
 
 <br/>
 
-> 🟢 **Open to work:** Software Engineer & AI Engineer roles in 🇨🇦 **Canada** and 🇮🇳 **India**
+> 🟢 **Open to work:** Software Engineer & AI Engineer roles in **Canada**
 
 </div>
 
@@ -49,7 +49,7 @@ timeline
     2017 - 2021 : 🎓 B.E. Computer Science (GTU)
     2021        : 🧪 Software Development Intern, Netzwerk Academy (Django & Python)
     2021 - 2023 : ⚙️ Software Engineer, Tech Extensor (C# / .NET APIs)
-    2023 - 2025 : 🎓 Diploma in OO Software Development (SAIT, Calgary)
+    2023 - 2025 : 🎓 Diploma in OO Software Development & Data Science (SAIT, Calgary)
     2025 - 2026 : 🏢 Software Developer, Landworks Resource Management (Spring Boot)
     Now         : 🤖 Building production AI systems (RAG, Agents, MCP)
 ```
@@ -131,7 +131,7 @@ Turns raw business data into decisions.
 ## 🎓 Education
 
 <details>
-<summary><b>🍁 Southern Alberta Institute of Technology (SAIT)</b> · Diploma in Object-Oriented Software Development · 2023 – 2025</summary>
+<summary><b>🍁 Southern Alberta Institute of Technology (SAIT)</b> · Diploma in Object-Oriented Software Development & Data Science · 2023 – 2025</summary>
 <br/>
 Object-oriented design, full-stack development, databases and team-based software projects in Calgary.
 </details>
